@@ -25,8 +25,8 @@ Every release binary is GPG-signed. Verify before running:
 ```sh
 curl -sO https://piniq.ai/pgp.asc
 gpg --import pgp.asc
-curl -sO https://github.com/cha0skvlt/CHA0S_AOE/releases/download/vX.Y.Z/CHA0S-AOE-vX.Y.Z-macos.dmg
-curl -sO https://github.com/cha0skvlt/CHA0S_AOE/releases/download/vX.Y.Z/CHA0S-AOE-vX.Y.Z-macos.dmg.sig
+curl -sO https://github.com/egrossbart/CHA0S_AOE/releases/download/vX.Y.Z/CHA0S-AOE-vX.Y.Z-macos.dmg
+curl -sO https://github.com/egrossbart/CHA0S_AOE/releases/download/vX.Y.Z/CHA0S-AOE-vX.Y.Z-macos.dmg.sig
 gpg --verify CHA0S-AOE-vX.Y.Z-macos.dmg.sig CHA0S-AOE-vX.Y.Z-macos.dmg
 ```
 

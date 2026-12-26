@@ -2,7 +2,7 @@
 
 **Agentic Operations Environment** — a native Rust desktop environment where AI agents work on real systems.
 
-[![Version](https://img.shields.io/badge/version-2.0.1-blue?style=flat-square)](https://github.com/cha0skvlt/CHA0S_AOE/releases)
+[![Version](https://img.shields.io/badge/version-2.0.1-blue?style=flat-square)](https://github.com/egrossbart/CHA0S_AOE/releases)
 [![License](https://img.shields.io/badge/license-EULA-orange?style=flat-square)](LICENSE-NOTICE.md)
 ![macOS](https://img.shields.io/badge/macOS-primary-000000?style=flat-square&logo=apple&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-2024-000000?style=flat-square&logo=rust&logoColor=white)
@@ -57,14 +57,14 @@ The shell is closed source. The tools around it are not:
 
 | Repository | What it is |
 | --- | --- |
-| [phylactery-mcp](https://github.com/cha0skvlt/phylactery-mcp) | the memory server: four circuits, typed graph, pgvector |
-| [downloader-mcp](https://github.com/cha0skvlt/downloader-mcp) | media engine: fetch, trim, convert, join, normalize |
-| [avatar-media-mcp](https://github.com/cha0skvlt/avatar-media-mcp) | avatar and media pipeline |
+| [phylactery-mcp](https://github.com/egrossbart/phylactery-mcp) | the memory server: four circuits, typed graph, pgvector |
+| [downloader-mcp](https://github.com/egrossbart/downloader-mcp) | media engine: fetch, trim, convert, join, normalize |
+| [avatar-media-mcp](https://github.com/egrossbart/avatar-media-mcp) | avatar and media pipeline |
 
 ## Get it
 
 - **Demo, 3 days, free** — [@piniqai_bot](https://t.me/piniqai_bot), `/key`
-- **Download** — `/download` in the bot, or [Releases](https://github.com/cha0skvlt/CHA0S_AOE/releases), GPG-signed
+- **Download** — `/download` in the bot, or [Releases](https://github.com/egrossbart/CHA0S_AOE/releases), GPG-signed
 - **Buy** — $149 for a 365-day key, [piniq.ai/cha0s](https://piniq.ai/cha0s)
 
 The key is signed offline and checked on your machine. No key server, no hardware ID, no network call. Expiry opens the Briefing gate until a new key is applied.
